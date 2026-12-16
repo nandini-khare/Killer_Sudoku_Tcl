@@ -1,2 +1,13 @@
-# Killer_Sudoku_Tcl
-A random Killer Sudoku puzzle generator and solver scripted in Tcl
+# Killer Sudoku (Tcl/Tk)
+
+A Killer Sudoku game that generates random puzzles with a unique solution.
+
+## Features
+- Random puzzle generator and backtracking solver
+- Notes mode for pencil marks (press N)
+- Check answers or show the solution
+
+## Run
+Requires Tcl/Tk 8.6 or newer.
+
+    wish killer_sudoku.tcl
