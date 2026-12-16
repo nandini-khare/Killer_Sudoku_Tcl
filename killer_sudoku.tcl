@@ -1,5 +1,5 @@
 #!/usr/bin/env tclsh
-# Killer Sudoku with random puzzle generation. Run: wish killer.tcl
+# Killer Sudoku with random puzzle generation. Run: wish killer_sudoku.tcl
 
 proc rnd {n} { expr {int(rand()*$n)} }
 proc shuffle {l} {
